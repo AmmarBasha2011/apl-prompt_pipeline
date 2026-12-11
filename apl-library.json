@@ -1,0 +1,20 @@
+{
+  "name": "prompt_pipeline",
+  "package": "prompt-pipeline",
+  "version": "1.0.0",
+  "title": "مكتبة prompt_pipeline للغة APL",
+  "description": "مكتبة prompt_pipeline للغة APL. كلمات عربية للغة APL تلف حزمة prompt_pipeline.",
+  "entry": "prompt_pipeline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prompt-pipeline"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prompt_pipeline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prompt_pipeline"
+}
