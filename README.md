@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة prompt_pipeline للغة APL
 
 مكتبة prompt_pipeline للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `prompt_pipeline`.
